@@ -4,7 +4,7 @@ using namespace std;
  
 int getSum(const vector<int>& sum){
    int total = 0;
-    for(int m : total){
+    for(int m : sum){
         total += m;
     }
     return total;
