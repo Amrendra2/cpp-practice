@@ -11,9 +11,10 @@ void sayHello(vector<string>& hello){
 }
 int main(){
     int n;
-
-    cout << "Enter the value of n: ";
+cout << "Enter the value of n: ";
     cin >> n;
+    vector<string> hello;
+    string name;
     for(int i = 0 ; i < n ; i++){
   cout << "Enter your name: ";
   cin >> name;
