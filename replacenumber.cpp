@@ -12,8 +12,8 @@ void doubleAll(vector<int>& num){
 int main(){
     vector<int> num = { 1 , 2 , 3};
   doubleAll(num);
-  for(int m : num){
-    cout << m << " ";
+  for(int n : num){
+    cout << n << " ";
   }
     return 0;
 }
