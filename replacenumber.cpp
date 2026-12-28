@@ -15,5 +15,6 @@ int main(){
   for(int n : num){
     cout << n << " ";
   }
+  cout << endl;
     return 0;
 }
