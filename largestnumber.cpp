@@ -11,5 +11,5 @@ int getMax(const vector<int> num){
 }
 
 int main(){
-    cout << getMax << endl;
+    cout << getMax(num) << endl;
 }
