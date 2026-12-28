@@ -11,5 +11,5 @@ int getSum(const vector<int> num){
 int main(){
     vector <int> num = {1,2,3,4,5};
     cout << getSum(num) << endl;
-    return o;
+    return 0;
 }
