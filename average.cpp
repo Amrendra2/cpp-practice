@@ -6,7 +6,7 @@ using namespace std;
 double GetAvg(vector<double>& average){
   int number = 0;
   for(double m : average){
-    average = ( m + number) / 2;
+    average = ( x + y) / 2;
 
   }
   return average;
