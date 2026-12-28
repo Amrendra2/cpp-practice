@@ -15,7 +15,10 @@ int main(){
     cout << "Enter the value of n: ";
     cin >> n;
     for(int i = 0 ; i < n ; i++){
-cout << sayHello(hello) << "Enter your name : ";
-
+  cout << "Enter your name: ";
+  cin >> name;
+ hello.push_back(name);
     }
+     sayHello(hello);
+     return 0;
 }
