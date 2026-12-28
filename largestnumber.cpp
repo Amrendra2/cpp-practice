@@ -11,5 +11,6 @@ int getMax(const vector<int> num){
 }
 
 int main(){
+    vector <int> num = {4 , 9 , 2 , 7};
     cout << getMax(num) << endl;
 }
