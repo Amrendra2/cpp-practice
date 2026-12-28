@@ -1,0 +1,21 @@
+#include<iostream>
+#include<string>
+#include<vector>
+using namespace std;
+void sayHello(vector<string>& hello){
+
+    for(const string& m : hello){
+        cout << "Hello " << m << endl;
+    }
+   
+}
+int main(){
+    int n;
+
+    cout << "Enter the value of n: ";
+    cin >> n;
+    for(int i = 0 ; i < n ; i++){
+cout << sayHello(hello) << "Enter your name : ";
+
+    }
+}
