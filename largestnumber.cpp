@@ -8,6 +8,7 @@ int getMax(const vector<int> num){
             largest = m;
         }
     }
+    return largest;
 }
 
 int main(){
