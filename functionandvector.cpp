@@ -2,14 +2,14 @@
 #include<vector>
 using namespace std;
 int countEven(const vector<int>& num) {
-  
-    for(int m : num){
+  int count = 0;
+    for(int m : count){
     
-   if(num % 2 == 0){
-        num+=m;
-        cout << num << endl;
-    }
+   if(count % 2 == 0){
+        count++;
 }
+}
+return count;
 }
 int main(){
     vector<int> num = {1 , 2 , 3 , 4 , 6};
