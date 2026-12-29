@@ -1,14 +1,11 @@
 #include<iostream>
 using namespace std;
 bool Even(int x){
-    if(x % 2 == 0){
-        cout << boolalpha << Even <<  endl;
-    }
     
-    return (x % 2);
+      return (x % 2 == 0);
 }
 int main(){
-    Even(4);
+  cout << boolalpha << Even(4) << endl; 
     
     return 0;
     
