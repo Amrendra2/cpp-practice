@@ -6,6 +6,7 @@ bool Even(int x){
 }
 int main(){
   cout << boolalpha << Even(7) << endl; 
+  cout << boolalpha << Even(4) << endl;
     
     return 0;
     
