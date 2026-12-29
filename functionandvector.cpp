@@ -5,7 +5,7 @@ int countEven(const vector<int>& num) {
   int count = 0;
     for(int m : num){
     
-   if(count % 2 == 0){
+   if(m % 2 == 0){
         count++;
 }
 }
