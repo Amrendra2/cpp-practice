@@ -13,6 +13,6 @@ string largestName(const vector<string>& Name){
 }
 int main() {
     vector<string> Name = {"Carol" , "Ben" , "Max"};
-largestName(Name);
+cout << "enter the name: "<< largestName(Name);
 return 0;
 }
